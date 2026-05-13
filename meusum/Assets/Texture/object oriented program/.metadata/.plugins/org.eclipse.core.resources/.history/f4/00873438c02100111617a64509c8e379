@@ -1,0 +1,12 @@
+
+public class task2 {
+    public static void main(String[] args) {
+        int num = 55; // you can change this number
+
+        if (num % 5 == 0 && num % 11 == 0) {
+            System.out.println("Number is divisible by both 5 and 11");
+        } else {
+            System.out.println("Number is NOT divisible by both 5 and 11");
+        }
+    }
+}

@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Task5 {
+public static void  main(String[] args) {
+	char a;
+	Scanner sc=new Scanner(System.in);
+	System.out.println("do you have medical cause or not? type (y,n)accordingly :");
+	a=sc.nextLine().charAt(0);
+	if (a=='y') {
+		System.out.println("yopu cant sit");
+	}
+	else if (a=='n') {
+		System.out.println("yup plz seat theres no problem");
+	}
+	else System.out.println("wrong letter entered");
+	}
+	
+}
+
+

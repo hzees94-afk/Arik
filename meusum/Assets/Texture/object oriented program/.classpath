@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="_pasted_code_/src"/>
+	<classpathentry kind="src" path="obor2 tuto/src"/>
+	<classpathentry kind="src" path="obortuto3/src"/>
+	<classpathentry kind="src" path="obor tuto3/src"/>
+	<classpathentry kind="src" path="OBOR WEEK1 WK/src"/>
+	<classpathentry kind="src" path="workshop2/src"/>
+	<classpathentry kind="output" path="OBOR WEEK1 WK/bin"/>
+</classpath>

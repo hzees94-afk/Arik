@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class task4 {
+	public static void main(String[]args) {
+		int a,b;
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter age of 1st person");
+		a=sc.nextInt();
+		System.out.println("Enter age of 2nd person");
+		a=sc.nextInt();
+		if (a>b) {
+			System.out.println(" 1st person is oldest and 2 is youngest");
+		}
+		else {
+			System.out.println("2nd person is oldest and 2 is youngest");
+		}
+		
+	}
+
+}

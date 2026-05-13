@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class task9 {
+	public static void main(String[] args){
+		int a=2, b=2, sum, sub, multiply, div;//variable declaration but if value assigned then variable inclination
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the value of a and b");
+		a=sc.nextInt();
+		b=sc.nextInt();
+		sum=a+b;
+		sub=a-b;
+		multiply=a*b;
+		div=a/b;
+		System.out.println("sum of two number:"+sum+"");
+		System.out.println("sub of two number:"+sub+"");
+		System.out.println("multiply of two number:"+multiply+"");
+		System.out.println("div of two number:"+div+"");
+		}
+		}
+}

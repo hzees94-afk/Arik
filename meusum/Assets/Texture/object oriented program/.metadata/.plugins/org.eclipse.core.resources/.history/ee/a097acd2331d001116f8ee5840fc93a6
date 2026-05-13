@@ -1,0 +1,15 @@
+
+import java.util.Scanner;
+class Task10{
+public static void main(String[] args){
+
+int a,b,peri;
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter lenght 'a' and breadh 'b':");
+a= sc.nextInt();
+b=sc.nextInt();
+peri=2*(a+b);
+
+System.out.println("perimeter is:" + peri);
+}
+}

@@ -1,0 +1,13 @@
+
+import java.util.Scanner;
+
+public class task4 {
+	public static void main(String[] args) {
+		String name;
+		int age;
+		double studentId;
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter value of a,b,c");
+		name=sc.nextLine();
+		age=sc.nextInt();
+		studentId=sc.nextDouble();
